@@ -1,3 +1,3 @@
-# Suertudo App
+# Suertudo
 
 Descarga la última versión
